@@ -11,7 +11,7 @@
 - Ida: voo por volta de 14h10–14h20 (LA 4787); às vezes há outro por volta de 21h05–21h35.
 - Volta: os buscadores só mostram JDO → FOR de manhã (6h) e ao meio-dia (12h). Voo depois das 17h não confirmado.
 - Referência: ida e volta costuma custar R$ 675–1.318; o mínimo visto foi R$ 314–341, mas em baixa temporada.
-- Alternativas: ônibus da Guanabara (R$ 110–240 por trecho) ou ida de avião + volta de ônibus.
+- Somente avião (o usuário não quer ônibus).
 
 ## Histórico do monitoramento
 | Data | Melhor opção encontrada | Abaixo de R$ 500? | Fonte |
